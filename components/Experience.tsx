@@ -7,7 +7,7 @@ const Experience: React.FC = () => {
     <section id="experiencia" className="section">
       <div className="wrap">
         <SectionHead
-          num="01 — Experiencia"
+          num="04 — Trayectoria"
           title="Trabajo con datos y territorio"
           intro="Consultorías para gobiernos municipales del Ecuador: planes de uso y gestión del suelo, gestión de riesgos, cartografía y patrimonio."
         />

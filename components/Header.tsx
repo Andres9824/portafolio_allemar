@@ -1,12 +1,13 @@
 import React, { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
+import { ir } from '../lib/router';
 
 const navLinks = [
-  { name: 'Experiencia', href: '#experiencia' },
-  { name: 'Proyectos', href: '#proyectos' },
-  { name: 'Habilidades', href: '#habilidades' },
-  { name: 'Formación', href: '#formacion' },
-  { name: 'Contacto', href: '#contacto' },
+  { name: 'Territorio', href: '/#territorio' },
+  { name: 'Herramientas', href: '/#herramientas' },
+  { name: 'Trayectoria', href: '/#experiencia' },
+  { name: 'Investigación', href: '/#proyectos' },
+  { name: 'Contacto', href: '/#contacto' },
 ];
 
 const Header: React.FC = () => {
@@ -23,7 +24,7 @@ const Header: React.FC = () => {
   return (
     <header className={`header ${isScrolled || isMenuOpen ? 'is-scrolled' : ''}`}>
       <div className="wrap header__inner">
-        <a href="#inicio" className="header__brand" onClick={() => setIsMenuOpen(false)}>
+        <a href="/" className="header__brand" onClick={(e) => { setIsMenuOpen(false); ir('/#inicio', e); }}>
           A. Lema<span>.</span>
         </a>
 
@@ -39,7 +40,7 @@ const Header: React.FC = () => {
 
         <nav id="nav" className={`header__nav ${isMenuOpen ? 'is-open' : ''}`}>
           {navLinks.map((link) => (
-            <a key={link.href} href={link.href} onClick={() => setIsMenuOpen(false)}>
+            <a key={link.href} href={link.href} onClick={(e) => { setIsMenuOpen(false); ir(link.href, e); }}>
               {link.name}
             </a>
           ))}

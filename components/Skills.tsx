@@ -6,7 +6,7 @@ const Skills: React.FC = () => {
   return (
     <section id="habilidades" className="section">
       <div className="wrap">
-        <SectionHead num="03 — Habilidades" title="Herramientas de trabajo" />
+        <SectionHead num="06 — Habilidades" title="Herramientas de trabajo" />
 
         <div className="skills">
           {SKILLS.map((skill) => (

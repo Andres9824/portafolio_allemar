@@ -6,7 +6,7 @@ const Education: React.FC = () => {
   return (
     <section id="formacion" className="section section--deep">
       <div className="wrap">
-        <SectionHead num="04 — Formación" title="Estudios y certificaciones" />
+        <SectionHead num="07 — Formación" title="Estudios y certificaciones" />
 
         <div className="edu">
           <div>

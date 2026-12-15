@@ -1,0 +1,7 @@
+name = "andres-lema"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "SERCOP"
+id = "414873752986448687c9ed6ffc21c3ee"

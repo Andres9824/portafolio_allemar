@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+.wrangler/
+_hero_prueba.jpg
+.claude/
+
+# datos de puntos para renderizar (no se publican)
+datos_render/
+_frames/

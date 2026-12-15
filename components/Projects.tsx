@@ -8,7 +8,7 @@ const Projects: React.FC = () => {
     <section id="proyectos" className="section section--deep">
       <div className="wrap">
         <SectionHead
-          num="02 — Proyectos"
+          num="05 — Investigación"
           title="Investigación aplicada"
           intro="Machine Learning e ingeniería de datos al servicio de preguntas de política pública."
         />
